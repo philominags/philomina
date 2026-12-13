@@ -9,8 +9,8 @@
 <link rel="icon" href="logo.png">
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
-  html { background: #052a18; }
-  body { width: 1080px; min-height: 2010px; margin: 0 auto; overflow: hidden; }
+  html { background: #052a18; overflow-x: hidden; }
+  body { width: 1080px; min-height: max(2010px, 100vh); min-height: max(2010px, 100svh); margin: 0 auto; overflow: hidden; }
   body {
     font-family: "Avenir Next", "Futura", sans-serif;
     color: #fff;
@@ -114,7 +114,7 @@
 
   <img class="watermark" src="logo.png" alt="">
 
-  <div class="content" style="min-height:2010px">
+  <div class="content" style="min-height: inherit">
     <div class="brand">
       <div class="badge"><img src="logo.png" alt="Philomina logo"></div>
       <h1>Philomina Global<br>Services</h1>
