@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080">
+<title>Philomina Global Services Co Ltd</title>
+<meta name="description" content="Freight Forwarding & Logistics · Ocean, Air, Inland, Dangerous Goods, Project Handling, Warehousing">
+<meta name="theme-color" content="#0b4a2b">
+<link rel="icon" href="logo.png">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { background: #052a18; }
+  body { width: 1080px; min-height: 2010px; margin: 0 auto; overflow: hidden; }
+  body {
+    font-family: "Avenir Next", "Futura", sans-serif;
+    color: #fff;
+    background:
+      radial-gradient(ellipse 900px 700px at 85% 8%, rgba(120, 220, 140, .35), transparent 70%),
+      radial-gradient(ellipse 800px 900px at 0% 100%, rgba(10, 60, 30, .9), transparent 70%),
+      linear-gradient(165deg, #0f5a35 0%, #0b4a2b 35%, #083a22 70%, #052a18 100%);
+    position: relative;
+  }
+  /* soft leaf-like curves */
+  .curves { position: absolute; inset: 0; }
+  .watermark {
+    position: absolute; left: 50%; top: 54%;
+    width: 1250px; transform: translate(-50%, -50%) rotate(-8deg);
+    filter: brightness(0) invert(1);
+    opacity: .06;
+  }
+  .content { position: relative; z-index: 2; height: 100%; display: flex; flex-direction: column; align-items: center; }
+
+  .brand { margin-top: 56px; text-align: center; }
+  .brand .badge {
+    width: 200px; height: 200px; border-radius: 50%;
+    background: #fff; margin: 0 auto 22px;
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 0 0 8px rgba(255,255,255,.15), 0 20px 50px rgba(0,0,0,.35);
+  }
+  .brand .badge img { width: 165px; }
+  .brand h1 {
+    font-family: "Futura", sans-serif; font-weight: 700;
+    font-size: 58px; letter-spacing: 7px; line-height: 1.05;
+    text-transform: uppercase;
+  }
+  .brand h2 {
+    font-family: "Futura", sans-serif; font-weight: 500;
+    font-size: 30px; letter-spacing: 14px; color: #9be8ae; margin-top: 10px;
+  }
+
+  .why { margin-top: 34px; width: 960px; position: relative; text-align: center; }
+  .why h3 { margin-bottom: 0;
+    font-family: "Futura", sans-serif; font-weight: 700;
+    font-size: 84px; letter-spacing: 4px; line-height: 1; position: relative; z-index: 3;
+    color: #fff; position: relative; z-index: 2;
+    text-shadow: 0 8px 25px rgba(0,0,0,.35);
+  }
+  .why h3 span { color: #7fe09a; }
+  .shipphoto { margin: -40px auto 0; width: 960px; height: 250px; border-radius: 30px; overflow: hidden;
+    box-shadow: 0 18px 45px rgba(0,0,0,.4); border: 2px solid rgba(160,235,180,.35); position: relative; z-index: 1; }
+  .shipphoto img { width: 100%; height: 100%; object-fit: cover; }
+
+  .grid {
+    margin-top: 22px; width: 960px;
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px;
+  }
+  .card {
+    background: linear-gradient(160deg, rgba(255,255,255,.12), rgba(255,255,255,.04));
+    border: 1.5px solid rgba(160, 235, 180, .35);
+    border-radius: 26px; padding: 22px 10px 20px; text-align: center;
+  }
+  .card svg { width: 64px; height: 64px; stroke: #b8f5c6; fill: none; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+  .card p { margin-top: 10px; font-size: 27px; font-weight: 600; line-height: 1.2; }
+
+  .contact { margin-top: auto; margin-bottom: 50px; width: 960px; }
+  .contact .label { text-align: center; font-size: 26px; letter-spacing: 10px; color: #9be8ae; margin-bottom: 18px; font-weight: 600; }
+  .row { text-decoration: none; transition: transform .15s;
+    display: flex; align-items: center; gap: 26px;
+    background: rgba(255,255,255,.96); color: #0b4a2b;
+    border-radius: 60px; padding: 13px 30px 13px 13px; margin-bottom: 15px;
+    box-shadow: 0 12px 30px rgba(0,0,0,.25);
+  }
+  .row .ic {
+    width: 70px; height: 70px; border-radius: 50%; flex: none;
+    background: linear-gradient(145deg, #2fa45c, #0f5a35);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .row .ic svg { width: 40px; height: 40px; stroke: #fff; fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+  .row .txt { font-size: 36px; font-weight: 600; letter-spacing: .5px; }
+
+  .tagline { margin-top: 18px; font-size: 27px; color: #e6f8ec; letter-spacing: 1px; font-weight: 500; }
+  .tagline b { color: #9be8ae; font-weight: 700; }
+  .services { margin-top: 24px; width: 960px; text-align: center; }
+  .services .label, .contact .label { }
+  .services .label { font-size: 24px; letter-spacing: 10px; color: #9be8ae; font-weight: 600; margin-bottom: 14px; }
+  .chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+  .chip { padding: 11px 24px; border-radius: 40px; font-size: 25px; font-weight: 600;
+    background: rgba(155, 232, 174, .14); border: 1.5px solid rgba(155,232,174,.45); color: #f1fff5; }
+  .row:active { transform: scale(.98); }
+  .row::after { content: "›"; margin-left: auto; font-size: 54px; color: #2fa45c; line-height: 1; }
+  .save { display: block; text-align: center; margin: 6px auto 0; padding: 22px; border-radius: 60px;
+    background: linear-gradient(145deg, #3bb36a, #157a44); color: #fff; font-size: 34px; font-weight: 700;
+    text-decoration: none; letter-spacing: 1px; border: 2px solid rgba(255,255,255,.35); box-shadow: 0 12px 30px rgba(0,0,0,.3); }
+</style>
+</head>
+<body>
+  <svg class="curves" viewBox="0 0 1080 1920" preserveAspectRatio="none">
+    <path d="M-50 420 C 300 300, 700 560, 1130 380" stroke="rgba(150,230,170,.10)" stroke-width="3" fill="none"/>
+    <path d="M-50 470 C 320 360, 700 610, 1130 440" stroke="rgba(150,230,170,.07)" stroke-width="2" fill="none"/>
+    <path d="M-50 1480 C 300 1380, 760 1600, 1130 1450" stroke="rgba(150,230,170,.08)" stroke-width="3" fill="none"/>
+    <circle cx="1020" cy="140" r="260" fill="rgba(160,240,180,.05)"/>
+    <circle cx="60" cy="1760" r="320" fill="rgba(0,0,0,.12)"/>
+  </svg>
+
+  <img class="watermark" src="logo.png" alt="">
+
+  <div class="content" style="min-height:2010px">
+    <div class="brand">
+      <div class="badge"><img src="logo.png" alt="Philomina logo"></div>
+      <h1>Philomina Global<br>Services</h1>
+      <h2>CO. LTD</h2>
+      <div class="tagline">Freight Forwarding &amp; Logistics &nbsp;·&nbsp; <b>20+ Years</b> of Experience</div>
+    </div>
+
+    <div class="why">
+      <h3>WHY <span>US</span></h3>
+      <div class="shipphoto"><img src="ship.jpg" alt=""></div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="24"/><ellipse cx="32" cy="32" rx="10" ry="24"/><path d="M8 32h48M12 20h40M12 44h40"/></svg>
+        <p>Global<br>Network</p>
+      </div>
+      <div class="card">
+        <svg viewBox="0 0 64 64"><circle cx="34" cy="24" r="14"/><path d="M34 16v16M38 19.5c-1-1.5-2.5-2-4-2-2.5 0-4 1.3-4 3s1.5 2.5 4 3 4 1.4 4 3.2-1.8 3-4 3c-1.8 0-3.4-.7-4.4-2"/><path d="M6 50h8l10-4h12c2 0 3-2 1.5-3.5L34 40H22"/><path d="M36 46l14-6c2.5-1 4 1.5 2 3L38 54H14"/></svg>
+        <p>Cost<br>Efficient</p>
+      </div>
+      <div class="card">
+        <svg viewBox="0 0 64 64"><rect x="6" y="26" width="30" height="24" rx="3"/><path d="M36 32h10l8 9v9H36z"/><circle cx="16" cy="52" r="4"/><circle cx="46" cy="52" r="4"/><circle cx="44" cy="14" r="10"/><path d="M44 8v6l4 3"/></svg>
+        <p>On-Time<br>Delivery</p>
+      </div>
+      <div class="card">
+        <svg viewBox="0 0 64 64"><path d="M10 14h34a10 10 0 0 1 0 20H20a10 10 0 0 0 0 20h20"/><path d="M38 8l6 6-6 6"/><circle cx="50" cy="54" r="7"/><path d="M47 54l2 2 4-4"/></svg>
+        <p>End-to-End<br>Handling</p>
+      </div>
+      <div class="card">
+        <svg viewBox="0 0 64 64"><rect x="8" y="8" width="28" height="38" rx="3"/><path d="M14 18h16M14 26h16M14 34h10"/><circle cx="44" cy="40" r="12"/><path d="M38.5 40l4 4 7-8"/></svg>
+        <p>Customs<br>Expertise</p>
+      </div>
+      <div class="card">
+        <svg viewBox="0 0 64 64"><rect x="16" y="4" width="32" height="56" rx="6"/><path d="M28 54h8"/><path d="M32 40s-9-8-9-15a9 9 0 0 1 18 0c0 7-9 15-9 15z"/><circle cx="32" cy="25" r="3"/></svg>
+        <p>Live<br>Tracking</p>
+      </div>
+    </div>
+
+    <div class="services">
+      <div class="label">OUR SERVICES</div>
+      <div class="chips">
+        <span class="chip">Ocean Freight</span><span class="chip">Air Freight</span><span class="chip">Inland Transport</span>
+        <span class="chip">Dangerous Goods</span><span class="chip">Project Handling</span><span class="chip">Warehousing</span>
+      </div>
+    </div>
+
+    <div class="contact">
+      <div class="label">CONTACT US · TAP TO CONNECT</div>
+      <a class="row" href="tel:+249969268999">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></div>
+        <div class="txt">+249 969 268 999</div>
+      </a>
+      <a class="row" href="mailto:Info@philominags.com">
+        <div class="ic"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg></div>
+        <div class="txt">Info@philominags.com</div>
+      </a>
+      <a class="row" href="https://www.philominags.com" target="_blank" rel="noopener">
+        <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+        <div class="txt">www.philominags.com</div>
+      </a>
+      <a class="save" href="philomina.vcf" download>＋ Save Contact</a>
+    </div>
+  </div>
+
+
+
+</body>
+</html>
